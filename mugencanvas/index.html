@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; media-src 'self' https: blob:; frame-src https:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  >
+  <title>mugenCanvas</title>
+  <link rel="stylesheet" href="../shared/style.css">
+  <script defer src="../shared/config.js"></script>
+  <script defer src="../shared/app.js"></script>
+</head>
+<body class="project-page" data-base="../">
+  <header class="site-header">
+    <nav class="global-nav" aria-label="グローバルナビ"></nav>
+    <nav class="sub-nav" aria-label="mugenCanvas サブナビ">
+      <a href="index.html" aria-current="page">概要</a>
+      <a href="download.html">ダウンロード</a>
+      <a href="faq.html">FAQ</a>
+      <a href="plans.html">プラン</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+  </header>
+
+  <main>
+      <section class="hero">
+          <p class="eyebrow">Application showcase</p>
+          <!-- <h1>mugenCanvas</h1> -->
+          <h1 class="hero-wordmark-wrap">
+              <img class="hero-wordmark"
+                   src="../shared/mugencanvas-wordmark.svg"
+                   alt="mugenCanvas">
+          </h1>
+          <p>究極の統合クリエイティブアプリ。</p>
+
+          <div class="actions">
+              <a class="btn primary" href="download.html">ダウンロード</a>
+              <a class="btn" href="#introduction">特徴を見る</a>
+          </div>
+
+          <img class="media"
+               src="https://i.imgur.com/SMfabs5.png"
+               alt="hero"
+               loading="lazy"
+               decoding="async">
+      </section>
+
+
+      <section class="split" id="introduction">
+          <img class="media"
+               src="https://i.imgur.com/qp97kLs.png"
+               alt="Introduction"
+               loading="lazy"
+               decoding="async">
+
+          <div>
+              <p class="eyebrow">Introduction</p>
+              <h2>すべて完結。</h2>
+              <p>テキスト、図形、手描き、表などの2D機能をすべて統合。アプリを切り替える必要がなく、思考を邪魔しません。</p>
+              <p>※アニメーションや3D機能は今後のアップデートで追加予定</p>
+          </div>
+      </section>
+
+      <section class="split reverse">
+          <div>
+              <p class="eyebrow">Introduction</p>
+              <h2>マルチOS。<br/>そして無料。 </h2>
+              <p>
+                  Windows, Mac, Linux の各プラットフォームで動作し、台数制限なしでオフライン利用可能。
+                  アカウント登録も不要です。
+              </p>
+              <p>
+                  基本的に無料で使用でき、商用利用も可能です。
+              </p>
+              <p>
+                  (エンタープライズ向け有償サポートライセンスをご希望の場合はお問い合わせ(Contact Form)よりご連絡ください。)
+              </p>
+              <p>
+                  プランの違いについては<a href="plans.html">プラン</a>ページをご覧ください。
+              </p>
+          </div>
+
+          <img class="media"
+               src="https://i.imgur.com/i1AcmbR.jpeg"
+               loading="lazy"
+               decoding="async">
+      </section>
+
+      <section data-gallery>
+          <p class="eyebrow">シーン別機能</p>
+          <h2>アイディアスケッチ</h2>
+
+          <div data-stage>
+              <img class="media"
+                   loading="lazy"
+                   decoding="async">
+          </div>
+
+          <p class="showcase-description" data-description>
+
+          </p>
+
+          <div class="topics">
+              <button type="button"
+                      data-src="https://i.imgur.com/RAfTJqY.png"
+                      data-kind="image"
+                      data-description=" キャンバス外にもスケッチやデザインが可能！サイズに依存せずアイディアを具現化。
+ キャンバスページの境界を非表示にして、完全に1枚のキャンバスのように使うことも可能。">
+                  <img src="https://i.imgur.com/RAfTJqY.png" alt="" loading="lazy">
+                  「ムゲンキャンバス」
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/XsD7ljo.mp4"
+                      data-kind="video"
+                      data-description="「Superellipse」などの多彩な図形に対応。
+さらに Live Boolean (ライブ・ブーリアン)による自動マージに対応。
+ブレンドツールはリアルタイムで反映されます。">
+                  <img src="https://i.imgur.com/ctpovBQ.jpeg" alt="" loading="lazy">
+                  多彩なシェイプツール
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/HQMIYbf.mp4"
+                      data-kind="video"
+                      data-description="「描画モード」はリアルタイムでプレビュー可能。より直感的な創造が可能です。">
+                  <img src="https://i.imgur.com/KoaMfnj.jpeg" alt="" loading="lazy">
+                  描画モードのリアルタイムプレビュー
+              </button>
+          </div>
+
+          <div class="actions">
+              <button type="button" data-prev>← 前へ</button>
+              <button type="button" data-next>次へ →</button>
+          </div>
+      </section>
+
+
+      <section data-gallery>
+          <p class="eyebrow">シーン別機能</p>
+          <h2>統合されたワークフロー</h2>
+
+          <div data-stage>
+              <img class="media"
+                   loading="lazy"
+                   decoding="async">
+          </div>
+
+          <p class="showcase-description" data-description>
+
+          </p>
+
+          <div class="topics">
+              <button type="button"
+                      data-src="https://i.imgur.com/qp97kLs.png"
+                      data-kind="image"
+                      data-description="統合された表ツールにより、アイディアやデータ整理がドキュメント内で完結。これまでの表計算ソフトでは難しかった、タイトルや文章、図形、手描きなどを含めた資料を作成可能。">
+                  <img src="https://i.imgur.com/qp97kLs.png" alt="" loading="lazy">
+                  表とオブジェクトのドキュメント
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/FeJ0rT9.png"
+                      data-kind="image"
+                      data-description="ボタンやスライダーなどを表に組み込み、直感的なデータ操作が可能。">
+                  <img src="https://i.imgur.com/FeJ0rT9.png" alt="" loading="lazy">
+                  多彩なシェイプツール
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/7A2m3nK.mp4"
+                      data-kind="video"
+                      data-description="オフセットツールではクリック・ドラッグでのシームレスなオフセットが可能。等高線や製図等の作図もスムーズに行えます。">
+                  <img src="https://i.imgur.com/ABL29ED.jpeg" alt="" loading="lazy">
+                  スマートオフセット
+              </button>
+          </div>
+
+          <div class="actions">
+              <button type="button" data-prev>← 前へ</button>
+              <button type="button" data-next>次へ →</button>
+          </div>
+      </section>
+
+
+      <section data-gallery>
+          <p class="eyebrow">シーン別機能</p>
+          <h2>プロレベルのワークフロー</h2>
+
+          <div data-stage>
+              <img class="media"
+                   loading="lazy"
+                   decoding="async">
+          </div>
+
+          <p class="showcase-description" data-description>
+
+          </p>
+
+          <div class="topics">
+              <button type="button"
+                      data-src="https://i.imgur.com/jjz9FX1.png"
+                      data-kind="image"
+                      data-description="テキストをスタイルごとに管理し、ツール設定も管理できるためチームやプロジェクトでの作業がより円滑に。">
+                  <img src="https://i.imgur.com/jjz9FX1.png" alt="" loading="lazy">
+                  スタイルライブラリ
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/gvXERRx.png"
+                      data-kind="image"
+                      data-description="完全テーマベースのカラー管理により、プロレベルの色づかいを自動的に実現。">
+                  <img src="https://i.imgur.com/gvXERRx.png" alt="" loading="lazy">
+                  テーマベースの色管理
+              </button>
+          </div>
+
+          <div class="actions">
+              <button type="button" data-prev>← 前へ</button>
+              <button type="button" data-next>次へ →</button>
+          </div>
+      </section>
+
+      <section data-gallery>
+          <p class="eyebrow">シーン別機能</p>
+          <h2>イラストレーションとマンガ</h2>
+
+          <div data-stage>
+              <img class="media"
+                   loading="lazy"
+                   decoding="async">
+          </div>
+
+          <p class="showcase-description" data-description>
+
+          </p>
+
+          <div class="topics">
+              <button type="button"
+                      data-src="https://i.imgur.com/MFZ4Ezk.mp4"
+                      data-kind="video"
+                      data-description="キャンバスサイズの制約を受けずにペンを走らせられます。筆圧に応じて色が変化するブラシや極端に透明な設定でもバンディングを極限まで低減したエアブラシ、ぼかしツールや色収差ツールなどが揃っています。">
+                  <img src="https://i.imgur.com/DM9FoFL.png" alt="" loading="lazy">
+                  マンガ・イラスト機能
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/wJoe0lX.png"
+                      data-kind="image"
+                      data-description="マンガ向けのコマ割り機能や集中線、フキダシなどの機能も搭載。トーンにも対応。">
+                  <img src="https://i.imgur.com/wJoe0lX.png" alt="" loading="lazy">
+                  マンガ機能
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/jafHUg4.mp4"
+                      data-kind="video"
+                      data-description="コマ割りは直感的にドラッグで行えるGUIをデザイン。">
+                  <img src="https://i.imgur.com/wJoe0lX.png" alt="" loading="lazy">
+                  ダイナミックコマ割り
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/wSHe1c9.mp4"
+                      data-kind="video"
+                      data-description="あらかじめ設定したルビを自動で割り振る機能を搭載。ルビを手動設定する必要はありません。">
+                  <img src="https://i.imgur.com/wnU9qD4.png" alt="" loading="lazy">
+                  自動ルビ機能
+              </button>
+
+              <button type="button"
+                      data-src="https://i.imgur.com/304XLb5.png"
+                      data-kind="image"
+                      data-description="連番画像をまとめて読み込める機能を搭載し、
+　フレーム単位でレタッチするシチュエーションにも対応。">
+                  <img src="https://i.imgur.com/304XLb5.png" alt="" loading="lazy">
+                  連番画像の読み込み
+              </button>
+          </div>
+
+          <div class="actions">
+              <button type="button" data-prev>← 前へ</button>
+              <button type="button" data-next>次へ →</button>
+          </div>
+      </section>
+
+
+      <section id="features">
+          <p class="eyebrow">Features</p>
+          <h2>その他の機能</h2>
+
+		  <div class="grid">
+			  <article class="tile">
+				  <img class="media"
+			   src="https://i.imgur.com/dSjxq7h.png"
+			   loading="lazy"
+			   decoding="async">
+				  <h3>マウスのみでUndo</h3>
+				  <p>Xbutton2+ホイールで高速Undoが可能</p>
+			  </article>
+
+			  <article class="tile">
+				  <img class="media"
+			   src="https://i.imgur.com/28uOTay.png"
+			   loading="lazy"
+			   decoding="async">
+				  <h3>UIスケーリング</h3>
+				  <p>高解像度のディスプレイでUIが小さいと感じるときは、右上のUIスケーラーからUIのサイズを変更できます。</p>
+			  </article>
+
+			  <article class="tile">
+				  <img class="media"
+			   src="https://i.imgur.com/sSlDus0.png"
+			   loading="lazy"
+			   decoding="async">
+				  <h3>オーバーレイUIの設定</h3>
+				  <p>オーバーレイUIが邪魔なときは非表示にする以外にも最小表示モードにもできます。</p>
+			  </article>
+
+			  <article class="tile">
+				  <img class="media"
+			   src="https://i.imgur.com/mg6hIPK.png"
+			   loading="lazy"
+			   decoding="async">
+				  <h3>矩形選択に対応</h3>
+                  <p>Alt+Dragでの矩形選択と編集に対応。(縦書きも可能) もちろん等幅フォントにも対応。</p>
+			  </article>
+			  <article class="tile">
+				  <img class="media"
+			   src="https://i.imgur.com/jwQs3J3.png"
+			   loading="lazy"
+			   decoding="async">
+				  <h3>構図グリッド</h3>
+				  <p>黄金比や白銀比、レイルマン構図などの構図グリッドにも対応</p>
+			  </article>
+			  <article class="tile">
+				  <img class="media"
+			   src="https://i.imgur.com/WeXEb67.png"
+			   loading="lazy"
+			   decoding="async">
+				  <h3>マークダウン対応</h3>
+				  <p>Markdown形式のファイル読み込みと編集にも対応</p>
+			  </article>
+
+		  </div>
+      </section>
+
+      <section>
+          <h2>ダウンロード</h2>
+          <div class="actions" data-downloads></div>
+          <a href="download.html">詳細を見る →</a>
+      </section>
+  </main>
+
+  <footer>© 2026 bibohlog, All rights reserved.</footer>
+</body>
+</html>

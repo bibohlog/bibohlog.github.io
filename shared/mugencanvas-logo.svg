@@ -1,0 +1,26 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 286 48"
+  role="img"
+  aria-labelledby="title"
+>
+  <title id="title">mugenCanvas</title>
+  <path
+    d="M8 24c0-8.4 6.8-15.2 15.2-15.2 12 0 17.8 12.6 24.8 24.8 5.2 9 9.3 14.4 16.8 14.4C73.2 48 80 41.2 80 32.8S73.2 17.6 64.8 17.6c-7.5 0-11.6 5.4-16.8 14.4C41 44.2 35.2 56.8 23.2 56.8"
+    fill="none"
+    stroke="#2375FF"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="6"
+    transform="translate(0 -8) scale(.72)"
+  />
+  <text
+    x="72"
+    y="32"
+    fill="#2375FF"
+    font-family="Noto Sans JP, NotoSansJP-Regular, sans-serif"
+    font-size="25"
+    font-weight="700"
+    letter-spacing="-0.8"
+  >mugenCanvas</text>
+</svg>

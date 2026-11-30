@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; media-src 'self' https: blob:; frame-src https:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  >
+  <title>FAQ</title>
+  <link rel="stylesheet" href="../shared/style.css">
+  <script defer src="../shared/config.js"></script>
+  <script defer src="../shared/app.js"></script>
+</head>
+<body class="project-page" data-base="../">
+  <header class="site-header">
+    <nav class="global-nav" aria-label="グローバルナビ"></nav>
+    <nav class="sub-nav" aria-label="mugenCanvas サブナビ">
+      <a href="index.html">概要</a>
+      <a href="download.html">ダウンロード</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a href="plans.html">プラン</a>
+      <a href="contact.html">問い合わせ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h1>よくある質問</h1>
+
+      <details>
+        <summary>ライセンス認証は必要ですか？</summary>
+        <p>いいえ。アプリ本体を使うのにライセンス認証は一切不要です。</p>
+      </details>
+
+      <details>
+        <summary>無料版の違いは何ですか？</summary>
+        <p>機能に違いはありません。法人でも使用可能です。</p>
+      </details>
+
+      <details>
+          <summary>Linux版の起動方法を教えてください。</summary>
+          <p>
+              端末で以下のコマンドを実行してください。
+              
+          </p>
+            <code>
+                cd "/展開先/Linux-x64" <br/>
+                chmod +x ./mugenCanvas <br/>
+                ./mugenCanvas <br/>
+            </code>
+      </details>
+      <details>
+        <summary>寄付やPro版の購入は可能ですか？</summary>
+        <p>はい！寄付は下記の窓口より随時受け付けています。</p>
+        <ul>
+          <li>PayPal：coming soon</li>
+          <li>Booth：<a href="https://bibohlog.booth.pm/">Boothページ</a></li>
+          <li>GitHub Sponsors：未定</li>
+          <li>Stripe：未定</li>
+          <li>口座振込：メールまたはメッセージ（法人向け）</li>
+          <li>その他の手段：要問い合わせ</li>
+        </ul>
+        <p>※Amazonギフトカード、BitCoin、イーサリアム などをご希望の場合はお問い合わせ欄からお願いします。</p>
+        <p>※寄付の証明をご提示いただければ金額に応じてProプランまたはそれ以上の資格が受けられます。</p>
+      </details>
+
+      <details>
+        <summary>継続的なメンテナンスやサポートの予定はどうなっていますか？</summary>
+        <p>Enterprise 契約が有効な限り契約で定めたメンテナンスやサポートは継続されます。期間は契約内で定めたものによりますが、基本的には3年～5年単位を想定しています。また、需要によっては場合は法人化や人員の増強も検討しています。</p>
+      </details>
+
+      <details>
+        <summary>Enterprise 等有料契約でのライセンス認証はどのような方式ですか？</summary>
+        <p>シリアルキーやアカウントでのライセンス認証は原則として実施せず、ライセンス実効性の判定は契約書ベースでの判断となります。</p>
+        <p>別途、企業向けの Enterprise EX プランでの上級サポートを必要とする場合のみ、システム的な上級ライセンス認証を行います。</p>
+      </details>
+
+      <details>
+        <summary>Enterprise EX でのライセンス認証はどのような方式ですか？</summary>
+        <p>Enterprise EX での上級ライセンス認証では署名と公開鍵による認証を行います。シリアルキーやドングルなどは使用しません。対象端末の常時インターネット接続も不要です。</p>
+      </details>
+
+      <details>
+        <summary>Enterprise EX での個別組織テナント設定対応や個別の機能開発/専用ビルドは可能ですか？</summary>
+        <p>別途見積もりとなります。</p>
+      </details>
+
+      <details>
+        <summary>組織内に存在する他社クリエイティブソフトからのプロジェクトファイル移管の相談および対応は可能ですか？</summary>
+        <p>Enterprise 以上の契約であれば、案件ごとにご相談の上お見積りとなります。また、基本的には成果保証型ではなく委託契約となります。</p>
+      </details>
+
+      <details>
+        <summary>リバースエンジニアリングやコピー（デッドコピー含む）は許可されていますか？</summary>
+        <p>一切許可されていません。確認された場合、悪質な故意と見做され、契約上限に依らない賠償請求に加え3000万円以上の違約罰を払うものとします。</p>
+        <p>※東京地方裁判所を管轄裁判所とします。</p>
+      </details>
+
+      <details>
+        <summary>mugenCanvas の品質はどのように担保されていますか？</summary>
+        <p>主に3つの視点からプロダクトの品質を管理しています。</p>
+        <ol>
+          <li>
+            <strong>目標を明確にする</strong>
+            <p>何よりもまず、成果物として目指すべき姿を最初に明確に定義します。これにより達成すべき品質そのものがあいまいにならないようにしています。</p>
+          </li>
+          <li>
+            <strong>コア機能の完全自動テスト</strong>
+            <p>アプリケーションに採用したC#.NET AvaloniaはHeadlessでの実行が可能なため、コア機能を分離した上でGUIなしでのテストが可能な部分を分離しています。コア機能単体の自動品質テストを作成することで、プロダクトのコードが複雑化しても機能が損なわれないことを常に確認できるようにしています。</p>
+          </li>
+          <li>
+            <strong>QA工程の確立</strong>
+            <p>コーディングAIにコンテナ内でのdotnet SDKおよびnupkgを実行させ、ビルド・デバッグを自己実行させた上でスクリーンショットつきQA（品質保証）を行うことで、実機確認等以外のテスト工程を自動化しています。これにより常にテストが適切な方法で行われることになり、ヒューマンエラーや（特に、いわゆる「めんどくさい」という理由での）人間のメンタル/フィジカルな理由での見落としや欠落を防止しています。</p>
+          </li>
+        </ol>
+      </details>
+    </section>
+  </main>
+
+  <footer>© 2026 bibohlog, All rights reserved.</footer>
+</body>
+</html>
